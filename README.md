@@ -3,8 +3,8 @@ This contaons all tasks
 
 ## Lab tasks
 
-- [lab 1](file link)
-- [lab 2](file link)
+- [lab 1]( PK)
+- [lab 2]()
 - [lab 3](file link)
 - [lab 4](file link)
 - [Lab 5](file link)
